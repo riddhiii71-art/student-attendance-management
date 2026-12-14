@@ -16,3 +16,7 @@ The attendance list is saved in the browser on your device. No extra software or
 - `index.html` - page structure
 - `styles.css` - layout and design
 - `script.js` - attendance actions and totals
+
+
+
+Name : Rishika Singh
