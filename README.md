@@ -1,6 +1,6 @@
 # Student Attendance Website
 
-A simple Student Attendance Management Website made with HTML, CSS, and JavaScript for Question 3.
+A simple Student Attendance Management Website made with HTML, CSS, and JavaScript.
 
 ## Run the project
 
